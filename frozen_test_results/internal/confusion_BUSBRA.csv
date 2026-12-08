@@ -1,0 +1,4 @@
+Actual,normal,benign,malignant
+normal,0,0,0
+benign,0,166,32
+malignant,0,13,69

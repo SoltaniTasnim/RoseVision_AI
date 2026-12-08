@@ -1,0 +1,38 @@
+{
+  "epoch": 9,
+  "architecture": "BreastClassifierV4",
+  "input_size": 384,
+  "method": "TTA",
+  "manifest_sha256": "76540149507f6cb38bfe7cf3e0531d261c322b0a1590c6859828ce8906153af7",
+  "reference_sha256": "3c15565033b28aabe7d0d1a4da02ff9532f56e461b1bf68e819f2685dca6841c",
+  "weights_sha256": "9e44ff22079777dced8b054c3d9b9d3c23bffaea9e5bd6a9ecdf9e4f79e2a318",
+  "validation_metrics": {
+    "v4_presence_weight": 0.0,
+    "v4_malignancy_weight": 0.75,
+    "presence_threshold": 0.265,
+    "malignant_threshold": 0.3,
+    "presence_BA": 0.8605442176870748,
+    "lesion_recall": 0.9591836734693877,
+    "normal_specificity": 0.7619047619047619,
+    "BRA_BA": 0.892253675663814,
+    "BUSI_BA": 0.9264705882352942,
+    "BRA_malignant_recall": 0.9081632653061225,
+    "BUSI_malignant_recall": 1.0,
+    "BRA_end_to_end_recall": 0.9081632653061225,
+    "BUSI_end_to_end_recall": 0.9666666666666667,
+    "score": 0.8930894938620609,
+    "eligible": true
+  },
+  "reference_metrics": {
+    "presence_BA": 0.8605442176870748,
+    "lesion_recall": 0.9591836734693877,
+    "normal_specificity": 0.7619047619047619,
+    "BRA_BA": 0.8457867017774852,
+    "BUSI_BA": 0.9132352941176471,
+    "BRA_malignant_recall": 0.8367346938775511,
+    "BUSI_malignant_recall": 0.9,
+    "BRA_end_to_end_recall": 0.8367346938775511,
+    "BUSI_end_to_end_recall": 0.8666666666666667,
+    "score": 0.8731887378607356
+  }
+}

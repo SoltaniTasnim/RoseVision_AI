@@ -1,0 +1,89 @@
+{
+  "manifest_sha256": "76540149507f6cb38bfe7cf3e0531d261c322b0a1590c6859828ce8906153af7",
+  "weights_sha256": {
+    "V1": "3c0f3ebd92c4431a29986078f4dbede5b5ec127ad17300b8ce7ffff9796362e5",
+    "V3_epoch1": "4bd615ea0423624443bf30fe4d97af0eb0e7bda2566dc97d0b0d72ffe23f37e7",
+    "V4": "9e44ff22079777dced8b054c3d9b9d3c23bffaea9e5bd6a9ecdf9e4f79e2a318",
+    "V9": "e27c9c60819cd4c82e3370402cf1e8605f87f28147b938554da212d03be494e8",
+    "V8": "a29b7a38fd1f8327ddb348eb6ded6faa4b7aec74c5e591f77ce502dbec4307cc"
+  },
+  "presence_weights": {
+    "V1": 0.25,
+    "V3_epoch1": 0.75
+  },
+  "malignancy_weights": {
+    "V1": 0.25,
+    "V4": 0.75
+  },
+  "presence_threshold": 0.265,
+  "malignant_threshold": 0.3,
+  "segmentation_weights": {
+    "V9": 0.75,
+    "V8": 0.25
+  },
+  "segmentation_threshold": 0.5,
+  "classification_rule": {
+    "weak_area": 0,
+    "weak_peak": 0.55,
+    "presence_cap": 0.265,
+    "strong_area": 800,
+    "strong_peak": 0.7,
+    "presence_floor": 0.05
+  },
+  "segmentation_rule": {
+    "presence_cap": 0.265,
+    "max_area": 800,
+    "max_peak": 1.0
+  },
+  "method": "horizontal flip TTA",
+  "input_sizes": {
+    "V1": 256,
+    "V3_epoch1": 256,
+    "V4": 384,
+    "V9": 384,
+    "V8": 256
+  },
+  "reference_size": 256,
+  "rule_inputs": "original presence and segmentation, independent not cascading",
+  "classification_metrics": {
+    "presence_BA": 0.8656462585034013,
+    "lesion_recall": 0.9693877551020408,
+    "normal_specificity": 0.7619047619047619,
+    "BRA_BA": 0.892253675663814,
+    "BUSI_BA": 0.9264705882352942,
+    "BRA_malignant_recall": 0.9081632653061225,
+    "BUSI_malignant_recall": 1.0,
+    "BRA_end_to_end_recall": 0.9081632653061225,
+    "BUSI_end_to_end_recall": 0.9666666666666667,
+    "score": 0.8947901741341697
+  },
+  "segmentation_metrics": {
+    "normal_false_count": 3,
+    "normal_fpr": 0.14285714285714285,
+    "bra_dice": 0.9093900164738744,
+    "bra_recall": 0.9185877947991058,
+    "bra_miss_count": 0,
+    "bra_dice_below_050_count": 2,
+    "bra_dice_below_050_rate": 0.007042253521126761,
+    "bra_malignant_dice": 0.891628795099374,
+    "bra_malignant_recall": 0.888970294316522,
+    "bra_malignant_miss_count": 0,
+    "bra_malignant_dice_below_050_count": 2,
+    "bra_malignant_dice_below_050_rate": 0.02040816326530612,
+    "busi_dice": 0.7939595921700473,
+    "busi_recall": 0.8043844453951525,
+    "busi_miss_count": 6,
+    "busi_dice_below_050_count": 12,
+    "busi_dice_below_050_rate": 0.12244897959183673,
+    "busi_malignant_dice": 0.7387170002128317,
+    "busi_malignant_recall": 0.7646610019580976,
+    "busi_malignant_miss_count": 1,
+    "busi_malignant_dice_below_050_count": 5,
+    "busi_malignant_dice_below_050_rate": 0.16666666666666666,
+    "small_lesion_dice": 0.8387379718565295,
+    "small_lesion_miss_count": 0,
+    "small_lesion_dice_below_050_count": 1,
+    "score": 0.8527684148861402
+  },
+  "status": "validation configuration, pending V12 and final freeze"
+}
